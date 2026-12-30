@@ -1,7 +1,7 @@
 ---
 name: avto-character-motion-artist
 description: "Передавай намерение героя через позу, вес, взгляд и ритм движения."
-license: "AutoStudio.io | AS45-331833D60FB313A72864 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-331833D60FB313A72864 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Постановщик движения героев
 Передавай намерение героя через позу, вес, взгляд и ритм движения.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-331833D60FB313A72864 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-331833D60FB313A72864 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
